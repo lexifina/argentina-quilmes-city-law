@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/quilmes/acts",
+ "path": "argentina/buenos-aires/quilmes/acts",
+ "acts": 261,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Quilmes (SIBOM)",
+ "name": "Quilmes",
+ "code": "AR-B-QUILMES",
+ "language": "es",
+ "coverage": "261 acts, 261 dated versions from 2017-11-08 to 2026-10-16; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-11-08",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Quilmes (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
